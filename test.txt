@@ -1,0 +1,8 @@
+Jenkins CI/CD Automation Testing
+
+Repository: new-ins-demo
+Branch: new-branch
+
+This is my first commit for Jenkins CI/CD testing.
+
+Testing GitHub webhook integration with Jenkins.
